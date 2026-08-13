@@ -1,0 +1,22 @@
+{
+  "name": "ai-crowd-detection-system",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs-backend-cpu": "^4.22.0",
+    "@tensorflow/tfjs-backend-webgl": "^4.22.0",
+    "@tensorflow/tfjs-core": "^4.22.0",
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "chart.js": "^4.4.7",
+    "lucide": "^0.474.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}
